@@ -8,7 +8,7 @@ try{
     $sql = "Create database dddd";
     $conn->exec($sql);
     echo("Database Created");
-} catch(Exeption $e) {
+} catch(Exception $e) {
     echo "not connecetd";
 }
 

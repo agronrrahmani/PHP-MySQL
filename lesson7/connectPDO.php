@@ -6,7 +6,7 @@ $pass = "";
 try{
     $conn = new PDO("mysql:host=$host", $user, $pass);
     echo "Connected";
-} catch(Exeption $e) {
+} catch(Exception $e) {
     echo "not connecetd";
 }
 
